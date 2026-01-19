@@ -1,0 +1,47 @@
+I am doing project can u help for this out for completing the module one of it i.e the user authentication module,
+
+Project statement is
+
+SkillForge is a smart e-learning platform that leverages AI to personalize student
+
+learning paths and dynamically generate exams tailored to each user’s skill level. By
+
+analyzing student progress, emotional feedback (optional), and performance trends,
+
+the system recommends learning resources and auto-generates custom quizzes
+
+using AI (e.g., LLM or GPT API). Built with Angular 19 on the frontend, Node.js
+
+(Express) backend, and a MySQL database, SkillForge redefines modern, adaptive
+
+education.
+
+Our current task is to complete the first module using react for front-end and srping boot(java,jwt) for backend and mysql for backend
+
+The module should contain login,signup pages along with role based dashboards(Student, Instructor, Admin)
+
+1. User Authentication &amp; Role-Based Dashboard
+
+Roles: Student, Instructor, Admin
+
+Services:
+
+ Registration/Login
+
+ JWT-based session management
+
+ Role-based dashboard redirection
+
+Expected Output Screenshot:
+
+ Login/Register screen
+
+ Dashboards with role-specific menus (e.g., Student → Learning; Instructor →
+
+Course Upload)
+
+
+
+So you can guide me accordingly including the installations required ,
+
+u give me step by step after each step i will confirm you then move to next step

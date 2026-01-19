@@ -1,0 +1,139 @@
+/* src/pages/Login.css */
+
+.login-container {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Enhancing the Bootstrap 'border' and 'shadow-sm' */
+.login-card {
+  background:rgb(119, 90, 119);
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05) !important;
+  padding: 2.5rem !important;
+  transition: all 0.3s ease;
+}
+
+.login-header {
+  font-weight: 700;
+  color:purple;
+  letter-spacing: -0.5px;
+}
+
+/* Customizing Form Controls */
+.form-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.form-control {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1); /* Indigo glow */
+  outline: none;
+}
+
+/* Redesigning the Bootstrap btn-success to SkillForge Primary */
+.btn-login {
+  background-color: whitesmoke !important;
+  border: none !important;
+  padding: 0.4rem !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  font-size: 1rem;
+  margin-top: 1rem;
+  transition: transform 0.2s ease, background-color 0.2s ease !important;
+}
+
+.btn-login:hover {
+  background-color: green;
+  transform: translateY(-2px);
+}
+
+/* Error Alerts Styling */
+.alert-danger {
+  border-radius: 8px;
+  border: none;
+  background-color: #fee2e2;
+  color: var(--danger);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Link Styling */
+.register-link {
+  color: rgb(19, 68, 19);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
+.btn-group {
+  display: flex;
+  background: #e2e8f0; /* Light gray track */
+  padding: 4px;
+  border-radius: 14px;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/* --- LOGIN BUTTON (Ghost/Outline Style) --- */
+.btn-header-login {
+  background: blue;
+  color: var(--text-main);
+  padding: 8px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-header-login:hover {
+  background-color: #f1f5f9;
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* --- REGISTER BUTTON (Primary CTA Style) --- */
+.btn-header-register {
+  background: green;
+  color: #ffffff;
+  padding: 9px 22px; /* Slightly larger/bolder than login */
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.2);
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.btn-header-register:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(79, 70, 229, 0.3);
+  filter: brightness(1.1);
+}
+
+.btn-header-register:active {
+  transform: translateY(0);
+}
