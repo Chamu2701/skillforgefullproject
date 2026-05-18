@@ -152,9 +152,9 @@ const Login = () => {
           </button>
         </form>
         
-        <p className="text-center mt-4 text-muted">
+        {/* <p className="text-center mt-4 text-muted">
             Don't have an account? <a href="/register" className="register-link">Register here</a>
-        </p>
+        </p> */}
       </div>
     </div>
   );
