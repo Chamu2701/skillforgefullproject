@@ -12,6 +12,7 @@ import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration;
 import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -26,6 +27,7 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 import java.util.Arrays;
 
 @Configuration
+@EnableWebSecurity
 @EnableMethodSecurity // Allows @PreAuthorize in your Controllers
 public class WebSecurityConfig {
   
@@ -68,6 +70,7 @@ public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
         .authorizeHttpRequests(auth -> 
           auth.requestMatchers("/api/auth/**").permitAll()
               .requestMatchers("/api/test/**").permitAll()
+              .requestMatchers("/error").permitAll()
               // Use hasAnyAuthority to match the database "ROLE_INSTRUCTOR" exactly
               .requestMatchers("/api/quizzes/create").hasAnyAuthority("ROLE_INSTRUCTOR", "ROLE_ADMIN")
               .requestMatchers("/api/quizzes/**").authenticated()
