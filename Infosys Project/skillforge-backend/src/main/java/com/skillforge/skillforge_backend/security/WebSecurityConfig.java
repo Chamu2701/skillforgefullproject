@@ -91,7 +91,7 @@ public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
       // configuration.setAllowedOrigins(Arrays.asList("http://localhost:3000")); 
       configuration.setAllowedOrigins(Arrays.asList(
           "http://localhost:3000", 
-          "https://skillforgebycham.netlify.app/" // Replace with your actual Netlify URL
+          "https://skillforgebycham.netlify.app" // Replace with your actual Netlify URL
       ));
       configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "DELETE", "OPTIONS"));
       configuration.setAllowedHeaders(Arrays.asList("Authorization", "Content-Type", "Accept"));
