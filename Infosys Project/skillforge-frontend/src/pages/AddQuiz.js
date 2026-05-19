@@ -35,7 +35,7 @@ const AddQuiz = () => {
     const user = JSON.parse(localStorage.getItem('user'));
     
     if (user && user.accessToken) {
-        axios.get('http://localhost:8080/api/users/students', {
+        axios.get('https://skillforge-backend-6jrp.onrender.com/api/users/students', {
             headers: {
                 Authorization: `Bearer ${user.accessToken}`
             }

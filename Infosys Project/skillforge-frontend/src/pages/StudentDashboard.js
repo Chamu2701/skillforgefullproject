@@ -56,7 +56,7 @@ const [allResults, setAllResults] = useState([]);   // To track performance/scor
       .catch(err => console.error("Error fetching suggestion:", err));
 
     axios
-      .get(`http://localhost:8080/api/quizzes/student/${user.id}`, {
+      .get(`https://skillforge-backend-6jrp.onrender.com/api/quizzes/student/${user.id}`, {
         headers: { Authorization: `Bearer ${user.accessToken}` },
       })
       .then((res) => {
@@ -68,7 +68,7 @@ const [allResults, setAllResults] = useState([]);   // To track performance/scor
     CourseService.getAllCourses()
       .then(res => {
         setCourses(res.data);
-        return axios.get(`http://localhost:8080/api/quizzes/student/${user.id}/details`, {
+        return axios.get(`https://skillforge-backend-6jrp.onrender.com/api/quizzes/student/${user.id}/details`, {
           headers: { Authorization: `Bearer ${user.accessToken}` },
         });
       })

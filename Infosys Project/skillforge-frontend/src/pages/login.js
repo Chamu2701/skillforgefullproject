@@ -27,7 +27,7 @@ const Login = () => {
     };
 
     // 1. Change endpoint from /login to /signin
-    const API_URL = 'http://localhost:8080/api/auth/signin'; 
+    const API_URL = 'https://skillforge-backend-6jrp.onrender.com/api/auth/signin'; 
 
     try {
         const response = await axios.post(API_URL, loginPayload); 

@@ -8,7 +8,7 @@ const StudentManagement = () => {
 
   useEffect(() => {
     // Fetch the new student report endpoint
-    axios.get("http://localhost:8080/api/users/student-reports", { headers: authHeader() })
+    axios.get("https://skillforge-backend-6jrp.onrender.com/api/users/student-reports", { headers: authHeader() })
       .then((res) => {
         setStudents(res.data);
         setLoading(false);

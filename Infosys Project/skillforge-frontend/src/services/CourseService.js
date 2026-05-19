@@ -1,8 +1,8 @@
 import axios from 'axios';
 import authHeader from './AuthHeader';
 
-const API_URL = 'http://localhost:8080/api/courses';
-const RESULT_API = 'http://localhost:8080/api/results';
+const API_URL = 'https://skillforge-backend-6jrp.onrender.com/api/courses';
+const RESULT_API = 'https://skillforge-backend-6jrp.onrender.com/api/results';
 
 class CourseService {
   

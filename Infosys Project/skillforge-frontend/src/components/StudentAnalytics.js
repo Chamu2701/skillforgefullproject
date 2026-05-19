@@ -23,7 +23,7 @@ const StudentAnalytics = () => {
   useEffect(() => {
     // FIX: Only run if user and accessToken exist to avoid 401 error
     if (user && user.accessToken) {
-      axios.get(`http://localhost:8080/api/quizzes/student/${user.id}/details`, {
+      axios.get(`https://skillforge-backend-6jrp.onrender.com/api/quizzes/student/${user.id}/details`, {
         headers: { 
           // Ensure Bearer token is passed correctly
           Authorization: `Bearer ${user.accessToken}` 

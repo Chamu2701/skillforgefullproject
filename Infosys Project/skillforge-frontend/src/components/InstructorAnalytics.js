@@ -19,7 +19,7 @@ const InstructorAnalytics = () => {
   const fetchAssignments = () => {
     if (user && (user.roles.includes("ROLE_INSTRUCTOR") || user.roles.includes("ROLE_ADMIN"))) {
       axios
-        .get("http://localhost:8080/api/quizzes/all-assignments", {
+        .get("https://skillforge-backend-6jrp.onrender.com/api/quizzes/all-assignments", {
           headers: { Authorization: `Bearer ${user.accessToken}` },
         })
         .then((res) => setAssignments(res.data))
@@ -28,7 +28,7 @@ const InstructorAnalytics = () => {
   };
   const fetchPerformanceResults = () => {
   // Pass the token if your service allows it, or use axios directly like assignments
-    axios.get("http://localhost:8080/api/quizzes/performance-results", {
+    axios.get("https://skillforge-backend-6jrp.onrender.com/api/quizzes/performance-results", {
       headers: { Authorization: `Bearer ${user.accessToken}` },
     })
     .then((res) => {
@@ -58,7 +58,7 @@ const InstructorAnalytics = () => {
       feedback: feedback
     };
 
-    axios.post("http://localhost:8080/api/quizzes/manual-grade", payload, { 
+    axios.post("https://skillforge-backend-6jrp.onrender.com/api/quizzes/manual-grade", payload, { 
         headers: { Authorization: `Bearer ${user.accessToken}` } 
       })
       .then(response => {

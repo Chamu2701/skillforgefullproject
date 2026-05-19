@@ -59,7 +59,7 @@ const Register = () => {
             registrationPayload.registrationKey = undefined; 
         }
         
-        const API_URL = 'http://localhost:8080/api/auth/signup'; 
+        const API_URL = 'https://skillforge-backend-6jrp.onrender.com/api/auth/signup'; 
 
         try {
             const response = await axios.post(API_URL, registrationPayload); 

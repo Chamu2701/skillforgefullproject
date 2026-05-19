@@ -2,7 +2,7 @@
 import axios from 'axios';
 import authHeader from './AuthHeader';
 
-const API_URL = 'http://localhost:8080/api/quizzes'; 
+const API_URL = 'https://skillforge-backend-6jrp.onrender.com/api/quizzes'; 
 
 /**
  * Helper to fetch the most current token from localStorage.
