@@ -45,6 +45,10 @@ public class AuthController {
   @Autowired
   JwtUtils jwtUtils;
 
+    @GetMapping("/ping")
+    public ResponseEntity<String> pingServer() {
+        return ResponseEntity.ok("Server is wide awake!");
+    }
   @PostMapping("/signin")
   public ResponseEntity<?> authenticateUser(@Valid @RequestBody LoginRequest loginRequest) {
 
